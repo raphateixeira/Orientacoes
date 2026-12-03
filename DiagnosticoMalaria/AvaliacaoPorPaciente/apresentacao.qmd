@@ -8,7 +8,7 @@ format: nova-revealjs
 
 <!--
   Cópia para o site de Orientações da apresentação do artigo do V Simpósio NDAE (09/11/2026).
-  Fonte: ~/GitRTx/SimposioNDAE/Artigo2B-Raphael-Pacientes/apresentacao/resultados.qmd (editar lá e copiar para cá).
+  Fonte: ~/GitRTx/Artigos2027/MAL2-ReavaliacaoPorPaciente/apresentacao/resultados.qmd (editar lá e copiar para cá).
   Trabalho NOVO, posterior à dissertação de Raphael Saraiva de Sousa (PPCA, 2026); em revisão pelos autores.
 -->
 
